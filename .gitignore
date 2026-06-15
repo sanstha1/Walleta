@@ -57,10 +57,9 @@ node_modules/
 npm-debug.log
 yarn-error.log
 dist/
-.env
-.env.*
 
 # Firebase
 google-services.json
 firebase-service-account.json
 GoogleService-Info.plist
+config.bat
