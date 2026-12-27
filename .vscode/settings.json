@@ -1,12 +1,6 @@
 {
   "java.configuration.updateBuildConfiguration": "interactive",
-  "task.allowAutomaticTasks": true,
+  "task.allowAutomaticTasks": "off",
   "debug.openDebug": "neverOpen",
-  "terminal.integrated.inheritEnv": false,
-  "tasks": {
-    "label": "lint on open",
-    "type": "shell",
-    "command": "npm run lint",
-    "runOn": "folderOpen"
-  }
+  "terminal.integrated.inheritEnv": false
 }
